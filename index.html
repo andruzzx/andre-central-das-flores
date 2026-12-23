@@ -1774,10 +1774,10 @@ body{background:var(--cream)}
           <div class="row"><span>Itens</span><span id="cartItems">0</span></div>
           <div class="row"><span>Subtotal de demonstração</span><span id="cartSubtotal">R$ 0,00</span></div>
           <div class="row"><span>Entrega</span><span id="cartDelivery">retirada na loja</span></div>
-          <div class="row grand"><span>Total de demonstração</span><b id="cartTotal">R$ 0,00</b></div>
+          <div class="row grand"><span>Total estimado de demonstração</span><b id="cartTotal">R$ 0,00</b></div>
         </div>
         <button class="clear-cart" id="clearCart" hidden>Esvaziar a cesta</button>
-        <p class="hint">Entregamos em toda a Região Metropolitana de Belém, incluindo Ananindeua e Marituba. Ao escolher “Entrega” no pedido, a taxa estimada entra neste total — são valores de exemplo, e a loja confirma disponibilidade e preço final no WhatsApp. Nada é cobrado por esta página. A cesta fica guardada neste aparelho se você atualizar a página.</p>
+        <p class="hint">A área de entrega mostrada nesta demonstração — Região Metropolitana de Belém, incluindo Ananindeua e Marituba — é uma hipótese a confirmar com a loja. Ao escolher “Entrega” no pedido, a taxa estimada entra neste total estimado — são valores de exemplo, e a loja confirma disponibilidade e preço final no WhatsApp. Nada é cobrado por esta página. A cesta fica guardada neste aparelho se você atualizar a página.</p>
       </div>
 
       <div class="panel">
@@ -1810,7 +1810,7 @@ body{background:var(--cream)}
           <div class="field" id="deliveryKmField" hidden>
             <label for="deliveryKm">Distância aproximada da loja, em km</label>
             <input id="deliveryKm" type="number" inputmode="decimal" min="1" max="200" step="0.5" placeholder="Ex.: 12" aria-describedby="deliveryKmHint deliveryKmError">
-            <p class="hint" id="deliveryKmHint" style="margin-top:.45rem">Saindo da loja, em São Brás, até o seu endereço. Se não souber, estime pelo mapa do celular.</p>
+            <p class="hint" id="deliveryKmHint" style="margin-top:.45rem">Saindo da loja, em São Brás, até o seu endereço. Se não souber, estime pelo mapa do celular. Neste caso o valor é ainda mais provisório, sujeito ao endereço real e à confirmação da loja.</p>
             <p class="field-error" id="deliveryKmError" hidden>Informe uma distância entre 1 e 200 km para calcular a entrega — ou escolha uma cidade da lista.</p>
           </div>
           <fieldset class="delivery-options">
@@ -1819,19 +1819,19 @@ body{background:var(--cream)}
               <label class="delivery-option">
                 <input type="radio" name="deliveryOption" value="loja" checked>
                 <span class="opt-text"><b>Entrega da loja</b>
-                <small>estimativa pela distância</small></span>
+                <small>cuidado com flores frágeis e horário combinado · estimativa pela distância, a confirmar</small></span>
                 <span class="opt-price" id="feeLoja">—</span>
               </label>
               <label class="delivery-option">
                 <input type="radio" name="deliveryOption" value="app">
-                <span class="opt-text"><b>Uber/99 Entrega</b>
-                <small>cerca de — o valor final é o do aplicativo na hora</small></span>
+                <span class="opt-text"><b>Por aplicativo (Uber/99)</b>
+                <small>estimativa de referência: cerca de — valor de exemplo, a confirmar</small></span>
                 <span class="opt-price" id="feeApp">—</span>
               </label>
             </div>
           </fieldset>
           <p class="delivery-summary" id="deliverySummary" aria-live="polite"></p>
-          <p class="delivery-note">Valores de exemplo — a loja confirma na conversa. A distância é aproximada, a partir da loja em São Brás, e a taxa escolhida já entra no total da cesta.</p>
+          <p class="delivery-note">Valor de exemplo nesta demonstração. O preço final é calculado pelo aplicativo no momento da coleta e confirmado pela loja no WhatsApp. A loja confirma no WhatsApp se a entrega por aplicativo está disponível para o seu endereço e horário. A cobertura por cidades mostrada aqui é hipótese da demonstração, a confirmar com a loja; a distância é aproximada, a partir da loja em São Brás, e a taxa estimada escolhida entra no total estimado da cesta.</p>
         </div>
         <div class="field">
           <label for="customerName">Seu nome <span style="color:var(--ink-soft);font-weight:600">(opcional)</span></label>
@@ -1988,7 +1988,7 @@ body{background:var(--cream)}
     <div class="totals" style="margin:0;border:0;padding:0">
       <div class="row"><span>Subtotal de demonstração</span><span id="drawerSubtotal">R$ 0,00</span></div>
       <div class="row"><span>Entrega</span><span id="drawerDelivery">retirada na loja</span></div>
-      <div class="row grand"><span>Total</span><b id="drawerTotal">R$ 0,00</b></div>
+      <div class="row grand"><span>Total estimado de demonstração</span><b id="drawerTotal">R$ 0,00</b></div>
     </div>
     <a class="btn btn-wa" id="drawerSend" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="0">Finalizar pelo WhatsApp</a>
     <button class="btn btn-ghost" id="drawerReview">Revisar dados do pedido</button>
@@ -2260,7 +2260,7 @@ body{background:var(--cream)}
      distância aproximada da loja (São Brás) até o destino.
        taxa = maior valor entre a mínima e (base + porKm × km),
      arredondada para o R$ 0,50 mais próximo.
-     "app" é só uma estimativa de referência do Uber/99 Entrega — o
+     "app" é só uma estimativa de referência por aplicativo (Uber/99) — o
      valor final é sempre o do aplicativo na hora da chamada. */
   var ENTREGA_CONFIG = {
     loja: { base: 6.00, porKm: 1.20, minima: 10.00 },
@@ -3146,7 +3146,7 @@ body{background:var(--cream)}
     var fee = estimate ? estimate.fee : 0;
     var total = money(subtotal + fee);
     var deliveryText = delivery!=="Entrega" ? "retirada na loja"
-      : estimate ? money(fee) + " (estimativa)" : "a calcular";
+      : estimate ? money(fee) + " (estimativa, a confirmar)" : "a calcular";
     $("cartItems").textContent = count;
     $("cartSubtotal").textContent = money(subtotal);
     $("cartDelivery").textContent = deliveryText;
@@ -3157,7 +3157,7 @@ body{background:var(--cream)}
     $("stickyTotal").textContent = total;
     $("stickyItems").textContent = cart.length
       ? count + (count===1 ? " item" : " itens") + " · " +
-        (estimate ? "com entrega estimada" : "total de demonstração")
+        (estimate ? "com entrega estimada" : "total estimado de demonstração")
       : "Cesta vazia";
     var badge = $("cartBadge");
     badge.textContent = count;
@@ -3405,14 +3405,14 @@ body{background:var(--cream)}
     var lojaFee = dest ? deliveryFeeFor(ENTREGA_CONFIG.loja, dest.km) : null;
     var appFee = dest ? deliveryFeeFor(ENTREGA_CONFIG.app, dest.km) : null;
     $("feeLoja").textContent = dest ? money(lojaFee) : "—";
-    $("feeApp").textContent = dest ? money(appFee) : "—";
+    $("feeApp").textContent = dest ? "cerca de " + money(appFee) : "—";
     $("deliverySummary").textContent = !dest
       ? "Informe a distância aproximada para ver a estimativa das duas opções."
       : "De São Brás até " + dest.rotulo + ": ~" + formatKm(dest.km) + " km. " +
         (deliveryOptionChoice() === "app"
-          ? "Uber/99 Entrega, cerca de " + money(appFee)
-          : "Entrega da loja, " + money(lojaFee)) +
-        ", já entra no total da cesta.";
+          ? "Por aplicativo (Uber/99) — estimativa de referência: cerca de " + money(appFee) + ", a confirmar pela loja"
+          : "Entrega da loja, estimativa de " + money(lojaFee) + ", a confirmar pela loja") +
+        ". Já entra no total estimado da cesta.";
     renderCart();
   }
   function buildDeliveryCalc(){
@@ -3454,18 +3454,19 @@ body{background:var(--cream)}
     var estimate = deliveryEstimate();
     lines.push("", "Subtotal de demonstração: " + money(cartTotal()));
     if(estimate){
-      lines.push("Entrega para " + estimate.destino + " (~" + formatKm(estimate.km) +
-        " km de São Brás): " + (estimate.option === "app"
-          ? "Uber/99 Entrega, cerca de " + money(estimate.fee) +
-            " (valor final é o do aplicativo na hora)"
-          : "entrega da loja, taxa estimada de " + money(estimate.fee) +
-            " (valor de exemplo, a confirmar)"));
-      lines.push("Total de demonstração: " + money(cartTotal() + estimate.fee) +
+      lines.push("Entrega escolhida: " + (estimate.option === "app"
+          ? "por aplicativo, estimativa de cerca de " + money(estimate.fee) +
+            ", a confirmar pela loja"
+          : "entrega da loja, estimativa de " + money(estimate.fee) +
+            ", a confirmar pela loja") +
+        " (para " + estimate.destino + ", ~" + formatKm(estimate.km) +
+        " km de São Brás; cobertura e valor de exemplo da demonstração)");
+      lines.push("Total estimado de demonstração: " + money(cartTotal() + estimate.fee) +
         " (itens + entrega estimada)");
     } else if(delivery === "Entrega"){
-      lines.push("Total de demonstração: " + money(cartTotal()) + " (entrega a combinar)");
+      lines.push("Total estimado de demonstração: " + money(cartTotal()) + " (entrega a combinar)");
     } else {
-      lines.push("Total de demonstração: " + money(cartTotal()) + " (retirada na loja)");
+      lines.push("Total estimado de demonstração: " + money(cartTotal()) + " (retirada na loja)");
     }
     lines.push("Forma de receber: " + delivery);
     var address = $("deliveryAddress").value.trim();

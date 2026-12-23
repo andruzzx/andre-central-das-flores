@@ -7,6 +7,8 @@
 <meta name="theme-color" content="#0A3323">
 <meta name="description" content="Demonstração privada de uma proposta de catálogo virtual para a Central das Flores, em Belém. Produtos, imagens, preços e informações comerciais são ilustrativos e dependem de confirmação da loja. Não é o site oficial.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Central das Flores — Demonstração">
@@ -1296,11 +1298,11 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h15l-1.7 8.5a2 2 0 0 1-2 1.5H8.6a2 2 0 0 1-2-1.6L4.3 3.6A1 1 0 0 0 3.3 3H2"/><circle cx="9" cy="21" r="1.4"/><circle cx="17" cy="21" r="1.4"/></svg>
           <span class="badge" id="cartBadge" hidden>0</span>
         </button>
-        <a class="btn btn-ig" href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener" aria-label="Instagram da Central das Flores, @centraldasfloresbelem (abre em nova aba)" title="Instagram @centraldasfloresbelem">
+        <a class="btn btn-ig" href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Central das Flores, @centraldasfloresbelem (abre em nova aba)" title="Instagram @centraldasfloresbelem">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.35" fill="#fff"/></svg>
           <span class="ig-label">Instagram</span>
         </a>
-        <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Central%20das%20Flores%20e%20quero%20saber%20mais." target="_blank" rel="noopener" data-whatsapp-contact aria-label="Falar com a loja no WhatsApp">
+        <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Central%20das%20Flores%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer" data-whatsapp-contact aria-label="Falar com a loja no WhatsApp">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
           <span class="wa-label">WhatsApp</span>
         </a>
@@ -1656,7 +1658,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
         <h3>Quer algo personalizado?</h3>
         <p>Não achou exatamente o que procura no catálogo? Conte a ideia para a loja no WhatsApp — ela confirma o que é possível montar, valores e prazos.</p>
       </div>
-      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%2C%20Central%20das%20Flores%21%20Quero%20algo%20personalizado%20e%20queria%20conversar%20sobre%20as%20possibilidades." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%2C%20Central%20das%20Flores%21%20Quero%20algo%20personalizado%20e%20queria%20conversar%20sobre%20as%20possibilidades." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
     </aside>
   </section>
 
@@ -1714,7 +1716,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
           <textarea id="orderNote" rows="2" maxlength="240" placeholder="Ex.: preciso para sábado de manhã; cartão escrito “feliz aniversário, mãe”."></textarea>
         </div>
         <div class="order-actions">
-          <a class="btn btn-wa" id="sendOrder" target="_blank" rel="noopener" aria-disabled="true" tabindex="0">
+          <a class="btn btn-wa" id="sendOrder" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="0">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
             Enviar pedido no WhatsApp</a>
           <button class="btn btn-ghost" id="copyOrder" disabled>Copiar texto do pedido</button>
@@ -1739,7 +1741,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
         <h3>Endereço</h3>
         <address>Tv. Quatorze de Abril, 1009 - São Brás, Belém - PA, 66060-460</address>
-        <a class="btn btn-green" href="https://maps.app.goo.gl/WmahVxo7puvEMptm6" target="_blank" rel="noopener" aria-label="Como chegar à Central das Flores no Google Maps (abre em nova aba)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
+        <a class="btn btn-green" href="https://maps.app.goo.gl/WmahVxo7puvEMptm6" target="_blank" rel="noopener noreferrer" aria-label="Como chegar à Central das Flores no Google Maps (abre em nova aba)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
       </div>
       <div class="info-card">
         <span class="ic green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span>
@@ -1749,8 +1751,8 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
       <div class="info-card">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5.1A8 8 0 1 1 21 12z"/></svg></span>
         <h3>Atendimento</h3>
-        <p>WhatsApp <a href="https://api.whatsapp.com/send?phone=5591981531998" target="_blank" rel="noopener">(91) 98153-1998</a><br>
-        Instagram <a href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener">@centraldasfloresbelem</a></p>
+        <p>WhatsApp <a href="https://api.whatsapp.com/send?phone=5591981531998" target="_blank" rel="noopener noreferrer">(91) 98153-1998</a><br>
+        Instagram <a href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener noreferrer">@centraldasfloresbelem</a></p>
       </div>
       <div class="info-card">
         <span class="ic green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3"/><circle cx="18.5" cy="17.5" r="3"/><path d="M5.5 17.5 9 10h4l2.5 7.5M13 10l1.8-4H17M9 10H6"/></svg></span>
@@ -1784,9 +1786,9 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
     <p>Entrega em toda a Região Metropolitana de Belém, incluindo Ananindeua e Marituba.</p>
     <p><strong>Demonstração privada:</strong> esta página foi montada para apresentar uma proposta à loja e não é o site oficial da Central das Flores. Todas as fotos são ilustrativas; preços, composições e pacotes são exemplos de demonstração, a confirmar com a loja.</p>
     <div class="foot-links">
-      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998" target="_blank" rel="noopener" data-whatsapp-contact>WhatsApp da loja</a>
-      <a class="btn btn-ghost" href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener">@centraldasfloresbelem</a>
-      <a class="btn btn-ghost" href="https://maps.app.goo.gl/WmahVxo7puvEMptm6" target="_blank" rel="noopener" aria-label="Como chegar à Central das Flores no Google Maps (abre em nova aba)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
+      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998" target="_blank" rel="noopener noreferrer" data-whatsapp-contact>WhatsApp da loja</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/centraldasfloresbelem/" target="_blank" rel="noopener noreferrer">@centraldasfloresbelem</a>
+      <a class="btn btn-ghost" href="https://maps.app.goo.gl/WmahVxo7puvEMptm6" target="_blank" rel="noopener noreferrer" aria-label="Como chegar à Central das Flores no Google Maps (abre em nova aba)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
     </div>
     <nav class="foot-nav" aria-label="Atalhos do rodapé">
       <a href="#inicio">Início</a>
@@ -1856,14 +1858,14 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
       <div class="row"><span>Subtotal de demonstração</span><span id="drawerSubtotal">R$ 0,00</span></div>
       <div class="row grand"><span>Total</span><b id="drawerTotal">R$ 0,00</b></div>
     </div>
-    <a class="btn btn-wa" id="drawerSend" target="_blank" rel="noopener" aria-disabled="true" tabindex="0">Finalizar pelo WhatsApp</a>
+    <a class="btn btn-wa" id="drawerSend" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="0">Finalizar pelo WhatsApp</a>
     <button class="btn btn-ghost" id="drawerReview">Revisar dados do pedido</button>
     <button class="btn btn-ghost" id="drawerContinue">Continuar comprando</button>
     <p class="hint" id="drawerHint" style="margin:0" aria-live="polite">Entrega e valor final são confirmados com a loja no WhatsApp. Nada é cobrado por esta página.</p>
   </div>
 </aside>
 
-<a class="wa-float is-context-hidden" id="waFloat" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Central%20das%20Flores%20e%20quero%20saber%20mais." target="_blank" rel="noopener" data-whatsapp-contact aria-label="Atalho para o WhatsApp da loja">
+<a class="wa-float is-context-hidden" id="waFloat" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Central%20das%20Flores%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer" data-whatsapp-contact aria-label="Atalho para o WhatsApp da loja">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
 </a>
 
@@ -1888,6 +1890,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
   function money(v){ return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}); }
   function $(id){ return document.getElementById(id); }
   function norm(s){ return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+  function escHtml(v){ return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
   var toastTimer = null;
   function toast(msg){
     var t = $("toast"); t.textContent = msg; t.classList.add("show");
@@ -2133,7 +2136,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
     return null;
   }
   function deleteBackup(key){
-    try{ document.cookie = key + "=; path=/; max-age=0; SameSite=Lax"; }catch(e){}
+    try{ document.cookie = key + "=; path=/; max-age=0; SameSite=Lax; Secure"; }catch(e){}
   }
   function writeBackup(key, value){
     try{
@@ -2141,7 +2144,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
          couber, apaga o cookie antigo: contingência velha ressuscitaria
          uma cesta que já mudou. */
       if(encodeURIComponent(value).length < 3500){
-        document.cookie = key + "=" + encodeURIComponent(value) + "; path=/; max-age=2592000; SameSite=Lax";
+        document.cookie = key + "=" + encodeURIComponent(value) + "; path=/; max-age=2592000; SameSite=Lax; Secure";
         return true;
       }
       deleteBackup(key);
@@ -2277,7 +2280,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
 
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.7C6.4 17 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.4.9 4.4 2.4C13 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7.1-9 10.8z"/></svg>';
   function favButton(p){
-    return '<button class="fav-btn" data-fav="'+p.id+'" aria-pressed="false" aria-label="Favoritar: '+p.name+'">'+HEART+'</button>';
+    return '<button class="fav-btn" data-fav="'+escHtml(p.id)+'" aria-pressed="false" aria-label="Favoritar: '+escHtml(p.name)+'">'+HEART+'</button>';
   }
   function priceHTML(p){
     return '<span class="price">'+money(p.price)+' <small>/ '+p.unit+'</small></span>'+
@@ -2304,13 +2307,13 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
     rows.forEach(function(p){
       html +=
         '<article class="feat-item">'+
-        '<button class="thumb" data-detail="'+p.id+'" aria-label="Ver detalhes de '+p.name+'">'+
-           '<img decoding="async" width="560" height="560" src="'+p.imgs[0]+'" alt="'+p.alt+'" loading="lazy"></button>'+
-        '<div class="info"><span class="tag '+TAG_CLASS[p.cat]+'">'+p.tag+'</span>'+
-        '<h3><button data-detail="'+p.id+'">'+p.name+'</button></h3>'+
-        '<p>'+p.desc+'</p>'+
+        '<button class="thumb" data-detail="'+escHtml(p.id)+'" aria-label="Ver detalhes de '+escHtml(p.name)+'">'+
+           '<img decoding="async" width="560" height="560" src="'+p.imgs[0]+'" alt="'+escHtml(p.alt)+'" loading="lazy"></button>'+
+        '<div class="info"><span class="tag '+TAG_CLASS[p.cat]+'">'+escHtml(p.tag)+'</span>'+
+        '<h3><button data-detail="'+escHtml(p.id)+'">'+escHtml(p.name)+'</button></h3>'+
+        '<p>'+escHtml(p.desc)+'</p>'+
         '<div class="row"><span class="price">'+money(p.price)+'</span>'+
-        '<button class="btn btn-primary" data-add="'+p.id+'" style="min-height:44px;padding:.55rem 1.05rem">Adicionar</button>'+
+        '<button class="btn btn-primary" data-add="'+escHtml(p.id)+'" style="min-height:44px;padding:.55rem 1.05rem">Adicionar</button>'+
         '</div></div></article>';
     });
     html += '</div>';
@@ -2327,21 +2330,21 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
     catalogCards[p.id] = card;
     card.innerHTML =
       '<div style="position:relative">'+
-        '<button class="ph" data-detail="'+p.id+'" aria-label="Ver detalhes de '+p.name+'">'+
+        '<button class="ph" data-detail="'+escHtml(p.id)+'" aria-label="Ver detalhes de '+escHtml(p.name)+'">'+
           '<span class="photo-seal">Foto ilustrativa</span>'+
-           '<img decoding="async" width="560" height="560" src="'+p.imgs[0]+'" alt="'+p.alt+'" loading="lazy"></button>'+
+           '<img decoding="async" width="560" height="560" src="'+p.imgs[0]+'" alt="'+escHtml(p.alt)+'" loading="lazy"></button>'+
         favButton(p)+
       '</div>'+
-      '<div class="bd"><span class="tag '+TAG_CLASS[p.cat]+'">'+p.tag+'</span>'+
-      '<h3><button data-detail="'+p.id+'">'+p.name+'</button></h3>'+
-      '<p class="desc">'+p.desc+'</p>'+
+      '<div class="bd"><span class="tag '+TAG_CLASS[p.cat]+'">'+escHtml(p.tag)+'</span>'+
+      '<h3><button data-detail="'+escHtml(p.id)+'">'+escHtml(p.name)+'</button></h3>'+
+      '<p class="desc">'+escHtml(p.desc)+'</p>'+
       '<span class="occ-line">'+p.occ.map(function(o){return OCC_LABELS[o];}).join(" · ")+'</span>'+
       '<div class="price-row">'+priceHTML(p)+'</div>'+
       '<div class="card-actions">'+
-        '<button class="btn btn-primary" data-add="'+p.id+'">Adicionar</button>'+
-        '<button class="btn-detail" data-detail="'+p.id+'">Detalhes</button>'+
+        '<button class="btn btn-primary" data-add="'+escHtml(p.id)+'">Adicionar</button>'+
+        '<button class="btn-detail" data-detail="'+escHtml(p.id)+'">Detalhes</button>'+
       '</div>'+
-      '<div class="qty-in-cart" id="qty-'+p.id+'" aria-live="polite"></div></div>';
+      '<div class="qty-in-cart" id="qty-'+escHtml(p.id)+'" aria-live="polite"></div></div>';
     grid.appendChild(card);
   });
 
@@ -2466,7 +2469,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
   PRODUCTS.forEach(function(p){
     productSearchIndex[p.id] = {
       keys: productSearchKeys(p),
-      hay: norm(p.name+" "+p.desc+" "+p.tag+" "+p.detail+" "+p.unit+" "+
+      hay: norm(p.name+" "+escHtml(p.desc)+" "+escHtml(p.tag)+" "+p.detail+" "+p.unit+" "+
         p.occ.map(function(o){return OCC_LABELS[o];}).join(" "))
     };
   });
@@ -2558,7 +2561,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
             : "")+
           '<button class="btn '+(elsewhere ? "btn-ghost" : "btn-primary")+'" data-empty-action="clear">Limpar busca e filtros</button>'+
           '<button class="btn btn-ghost" data-empty-action="all">Ver todo o catálogo</button>'+
-          '<a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%2C%20Central%20das%20Flores%21%20Quero%20algo%20personalizado%20e%20queria%20conversar%20sobre%20as%20possibilidades." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>';
+          '<a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5591981531998&amp;text=Ol%C3%A1%2C%20Central%20das%20Flores%21%20Quero%20algo%20personalizado%20e%20queria%20conversar%20sobre%20as%20possibilidades." target="_blank" rel="noopener noreferrer">Pedir no WhatsApp</a></div>';
         if(term) $("emptyTerm").textContent = term;
       }
     }
@@ -2587,14 +2590,14 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
     });
     track.innerHTML = list.map(function(p){
       return '<article class="plant-card"><div style="position:relative">'+
-        '<button class="ph" data-detail="'+p.id+'" aria-label="Ver detalhes de '+p.name+'">'+
+        '<button class="ph" data-detail="'+escHtml(p.id)+'" aria-label="Ver detalhes de '+escHtml(p.name)+'">'+
         '<span class="photo-seal">Foto ilustrativa</span>'+
-        '<img decoding="async" width="560" height="560" loading="lazy" src="'+p.imgs[0]+'" alt="'+p.alt+'"></button>'+
-        favButton(p)+'</div><div class="bd"><span class="tag green">'+p.tag+' · demonstração</span>'+
-        '<h3><button data-detail="'+p.id+'">'+p.name+'</button></h3><p class="desc">'+p.desc+'</p>'+
+        '<img decoding="async" width="560" height="560" loading="lazy" src="'+p.imgs[0]+'" alt="'+escHtml(p.alt)+'"></button>'+
+        favButton(p)+'</div><div class="bd"><span class="tag green">'+escHtml(p.tag)+' · demonstração</span>'+
+        '<h3><button data-detail="'+escHtml(p.id)+'">'+escHtml(p.name)+'</button></h3><p class="desc">'+escHtml(p.desc)+'</p>'+
         '<div class="price-row">'+priceHTML(p)+'</div><div class="card-actions">'+
-        '<button class="btn btn-primary" data-add="'+p.id+'">Adicionar</button>'+
-        '<button class="btn-detail" data-detail="'+p.id+'">Detalhes</button></div></div></article>';
+        '<button class="btn btn-primary" data-add="'+escHtml(p.id)+'">Adicionar</button>'+
+        '<button class="btn-detail" data-detail="'+escHtml(p.id)+'">Detalhes</button></div></div></article>';
     }).join("");
     $("plantEmpty").hidden = list.length>0;
     syncFavorites(); initCarousels(track.closest("[data-carousel]"));
@@ -2842,9 +2845,9 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
          p.occ.some(function(o){ return modalProduct.occ.indexOf(o)>-1; })) rel.push(p);
     });
     $("relatedGrid").innerHTML = rel.slice(0,3).map(function(p){
-      return '<button class="rel-item" data-detail="'+p.id+'" aria-label="Ver detalhes de '+p.name+'">'+
+      return '<button class="rel-item" data-detail="'+escHtml(p.id)+'" aria-label="Ver detalhes de '+escHtml(p.name)+'">'+
         '<img decoding="async" src="'+p.imgs[0]+'" alt="" loading="lazy">'+
-        '<span class="rel-bd"><b>'+p.name+'</b><span>'+money(p.price)+'</span></span></button>';
+        '<span class="rel-bd"><b>'+escHtml(p.name)+'</b><span>'+money(p.price)+'</span></span></button>';
     }).join("");
     syncFavorites();
     if(!$("modalBackdrop").classList.contains("open")) lastFocus = document.activeElement;
@@ -2911,10 +2914,10 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
         '<img decoding="async" class="thumb" src="'+p.imgs[0]+'" alt="">'+
         '<div class="info"><b></b><small>'+p.unit+' · '+money(p.price)+'</small>'+
         '<div class="mini-stepper">'+
-          '<button data-cart-dec="'+p.id+'" aria-label="Diminuir quantidade de '+p.name+'">−</button>'+
+          '<button data-cart-dec="'+escHtml(p.id)+'" aria-label="Diminuir quantidade de '+escHtml(p.name)+'">−</button>'+
           '<output aria-label="Quantidade">'+line.qty+'</output>'+
-          '<button data-cart-inc="'+p.id+'" aria-label="Aumentar quantidade de '+p.name+'">+</button>'+
-          '<button class="remove" data-cart-remove="'+p.id+'">remover</button>'+
+          '<button data-cart-inc="'+escHtml(p.id)+'" aria-label="Aumentar quantidade de '+escHtml(p.name)+'">+</button>'+
+          '<button class="remove" data-cart-remove="'+escHtml(p.id)+'">remover</button>'+
         '</div></div>'+
         '<span class="line-price">'+money(p.price*line.qty)+'</span></div>';
     }).join("");
@@ -3179,7 +3182,7 @@ body{background:linear-gradient(180deg,#F7F4D5 0,#FFFBEA 34%,#F7F4D5 100%)}
       link.removeAttribute("tabindex");
       link.removeAttribute("title");
       link.target = "_blank";
-      link.rel = "noopener";
+      link.rel = "noopener noreferrer";
     });
     var href = "https://api.whatsapp.com/send?phone=" + WHATS + "&text=" + encodeURIComponent(orderText());
     [$ ("sendOrder"), $("drawerSend")].forEach(function(link){

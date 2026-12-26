@@ -3932,9 +3932,10 @@ footer{background:linear-gradient(160deg,#0A3323,#105666)}
 .cat-tile .lbl{position:static;padding:0;background:none;color:inherit}
 .cat-tile .lbl small{color:inherit;opacity:.88}
 .cat-tile .cat-big{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:3rem;line-height:1}
-.family-card{padding:1rem;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;
-  border:1.5px solid var(--line);border-radius:16px;background:#fff}
-.family-card span{padding:0}
+.family-card{padding:0;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;
+  border:1.5px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;text-align:left}
+.family-card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center;display:block;background:var(--cream)}
+.family-card span{padding:.7rem .9rem .85rem}
 .family-card b{font-size:1.55rem}
 .mosaic-item{background:#fff;border:1.5px solid var(--line);border-radius:18px;min-height:0;
   padding:1.2rem 1.25rem;color:#0A3323}
@@ -4237,22 +4238,22 @@ footer{background:linear-gradient(160deg,#0A3323,#105666)}
     <div class="carousel-shell" data-carousel>
       <button type="button" class="carousel-btn prev" data-carousel-prev aria-label="Espécies anteriores">‹</button>
       <div class="carousel-track" data-carousel-track tabindex="0" aria-label="Carrossel de espécies">
-        <button type="button" class="family-card" data-family-search="rosas"><span><b>Rosas</b><small>por comprimento</small></span></button>
-        <button type="button" class="family-card" data-family-search="alstroemeria"><span><b>Alstroemeria</b><small>giro e duração</small></span></button>
-        <button type="button" class="family-card" data-family-search="lisianthus"><span><b>Lisianthus</b><small>evento e vitrine</small></span></button>
-        <button type="button" class="family-card" data-family-search="tulipas"><span><b>Tulipas</b><small>no catálogo deles</small></span></button>
-        <button type="button" class="family-card" data-family-search="lírios"><span><b>Lírios</b><small>presença e perfume</small></span></button>
-        <button type="button" class="family-card" data-family-search="girassóis"><span><b>Girassóis</b><small>vitrine que chama</small></span></button>
-        <button type="button" class="family-card" data-family-search="orquídeas"><span><b>Orquídeas</b><small>cascata p/ revenda</small></span></button>
-        <button type="button" class="family-card" data-family-search="hortênsias"><span><b>Hortênsias</b><small>volume no arranjo</small></span></button>
-        <button type="button" class="family-card" data-family-search="callas"><span><b>Callas</b><small>40/50 cm</small></span></button>
-        <button type="button" class="family-card" data-family-search="folhagens"><span><b>Folhagens</b><small>verde e acabamento</small></span></button>
-        <button type="button" class="family-card" data-family-search="cachepots"><span><b>Cachepots</b><small>pacotes p/ revenda</small></span></button>
-        <button type="button" class="family-card" data-family-search="áster"><span><b>Áster</b><small>preenchimento fino</small></span></button>
-        <button type="button" class="family-card" data-family-search="boca-de-leão"><span><b>Boca-de-leão</b><small>altura no arranjo</small></span></button>
-        <button type="button" class="family-card" data-family-search="gypsofila"><span><b>Gypsofila</b><small>mosquitinho · acabamento</small></span></button>
-        <button type="button" class="family-card" data-family-search="eucalipto"><span><b>Eucalipto</b><small>verde nobre</small></span></button>
-        <button type="button" class="family-card" data-family-search="espuma floral"><span><b>Espuma floral</b><small>caixa e unidade</small></span></button>
+        <button type="button" class="family-card" data-family-search="rosas"><img decoding="async" loading="lazy" src="assets/images/prod-236.webp" alt=""><span><b>Rosas</b><small>por comprimento</small></span></button>
+        <button type="button" class="family-card" data-family-search="alstroemeria"><img decoding="async" loading="lazy" src="assets/images/prod-11.webp" alt=""><span><b>Alstroemeria</b><small>giro e duração</small></span></button>
+        <button type="button" class="family-card" data-family-search="lisianthus"><img decoding="async" loading="lazy" src="assets/images/prod-34.webp" alt=""><span><b>Lisianthus</b><small>evento e vitrine</small></span></button>
+        <button type="button" class="family-card" data-family-search="tulipas"><img decoding="async" loading="lazy" src="assets/images/prod-sem-foto.webp" alt=""><span><b>Tulipas</b><small>no catálogo deles</small></span></button>
+        <button type="button" class="family-card" data-family-search="lírios"><img decoding="async" loading="lazy" src="assets/images/prod-280.webp" alt=""><span><b>Lírios</b><small>presença e perfume</small></span></button>
+        <button type="button" class="family-card" data-family-search="girassóis"><img decoding="async" loading="lazy" src="assets/images/prod-81.webp" alt=""><span><b>Girassóis</b><small>vitrine que chama</small></span></button>
+        <button type="button" class="family-card" data-family-search="orquídeas"><img decoding="async" loading="lazy" src="assets/images/prod-234.webp" alt=""><span><b>Orquídeas</b><small>cascata p/ revenda</small></span></button>
+        <button type="button" class="family-card" data-family-search="hortênsias"><img decoding="async" loading="lazy" src="assets/images/prod-353.webp" alt=""><span><b>Hortênsias</b><small>volume no arranjo</small></span></button>
+        <button type="button" class="family-card" data-family-search="callas"><img decoding="async" loading="lazy" src="assets/images/prod-284.webp" alt=""><span><b>Callas</b><small>40/50 cm</small></span></button>
+        <button type="button" class="family-card" data-family-search="folhagens"><img decoding="async" loading="lazy" src="assets/images/prod-137.webp" alt=""><span><b>Folhagens</b><small>verde e acabamento</small></span></button>
+        <button type="button" class="family-card" data-family-search="cachepots"><img decoding="async" loading="lazy" src="assets/images/prod-1084.webp" alt=""><span><b>Cachepots</b><small>pacotes p/ revenda</small></span></button>
+        <button type="button" class="family-card" data-family-search="áster"><img decoding="async" loading="lazy" src="assets/images/prod-58.webp" alt=""><span><b>Áster</b><small>preenchimento fino</small></span></button>
+        <button type="button" class="family-card" data-family-search="boca-de-leão"><img decoding="async" loading="lazy" src="assets/images/prod-12.webp" alt=""><span><b>Boca-de-leão</b><small>altura no arranjo</small></span></button>
+        <button type="button" class="family-card" data-family-search="gypsofila"><img decoding="async" loading="lazy" src="assets/images/prod-35.webp" alt=""><span><b>Gypsofila</b><small>mosquitinho · acabamento</small></span></button>
+        <button type="button" class="family-card" data-family-search="eucalipto"><img decoding="async" loading="lazy" src="assets/images/prod-36.webp" alt=""><span><b>Eucalipto</b><small>verde nobre</small></span></button>
+        <button type="button" class="family-card" data-family-search="espuma floral"><img decoding="async" loading="lazy" src="assets/images/prod-64.webp" alt=""><span><b>Espuma floral</b><small>caixa e unidade</small></span></button>
       </div><button type="button" class="carousel-btn next" data-carousel-next aria-label="Próximas espécies">›</button>
       <div class="carousel-progress" aria-hidden="true"><span data-carousel-progress></span></div>
     </div>
